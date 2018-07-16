@@ -243,3 +243,8 @@ ilovephp =ilovepython.replace("python","php")
 print(ilovephp)
 ```
 
+``` python
+ss="my email address is liyibo@pku.edu.cn 123";
+
+print (ss[ss.rfind(" ",0,ss.find('@'))+1:ss.find(" ",ss.find('@')):1])
+```
