@@ -179,7 +179,7 @@ for char in ss:
 print count
 ```
 
-```
+``` python
 >>> ss
 'banananananana'
 >>> ss.upper()
@@ -192,7 +192,7 @@ print count
 'Banananananana'
 ```
 
-```
+``` python
 >>> ccc="  i love python    \n"
 >>> ccc
 '  i love python    \n'
@@ -207,12 +207,12 @@ print count
 '  i love python'
 ```
 
-```
+``` python 
 aaa="1234567890"
 aaa.find("1")
 ```
 
-```
+``` python 
 >>> ss
 'banananananana'
 >>> ss.find("a")
