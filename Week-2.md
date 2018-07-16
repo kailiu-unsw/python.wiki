@@ -51,3 +51,45 @@ print b
 >>> print(c)
 [5, 6, 7]
 ```
+
+```
+###find the largest number
+max(range(10))
+
+maxValue=0
+for i in range(10):
+    if i >maxValue:
+        maxValue=i
+print(maxValue)
+```
+
+``` python
+###calculate the count, sum and average
+n=0
+sum = 0
+for i in range(10):
+    n=n+1
+    sum=sum+i
+average=float(sum)/n
+print('''the count is %s, the sum is %s,
+the average is %s'''%(n,sum,average))
+```
+
+``` python
+import numpy
+print(numpy.sum(range(10)))
+print(numpy.std(range(10)))
+print(numpy.average(range(10)))
+```
+
+```
+###calculate the count, sum and average
+n=0
+sum = 0
+for i in range(10):
+    n=n+1
+    sum=sum+i
+average=float(sum)/n
+print('''the count is %s, the sum is %d,
+the average is %1.10f'''%(n,sum,average))
+```
