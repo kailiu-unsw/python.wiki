@@ -234,3 +234,11 @@ for index in range(len(ss)):
     if "a" == ss[index]:
         print("a is located at:", ss[index:].find("a") + index)
 ```
+
+```
+ilovepython = "i really love python"
+for word in ilovepython.split(" "):
+    print(word)
+ilovephp =ilovepython.replace("python","php")
+print(ilovephp)
+```
