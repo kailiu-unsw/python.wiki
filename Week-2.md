@@ -112,3 +112,125 @@ for name in contacts:
     """%(name,name)
     print emailContent
 ```
+# Lecture 6 String
+```  python
+str1 = "Hello"
+str2 = 'Python' * 3
+print(str1+" "+str2)
+
+int("123")
+```
+```  python
+int(eval("123.22"))
+float("123")
+```
+### String slicing
+```  python
+s = "I reallhy looooooove Python"
+
+s[0]
+
+s[0:3]
+
+s[0:10:2]
+
+bbb = "1234567890"
+
+bbb[0:10:2]
+
+ccc = "1234567890"
+
+ccc[-1]
+
+ccc[-5:-1:2]
+
+ccc[::]
+
+ccc[::2]
+
+ccc[1::2]
+```
+
+``` python
+s = "I love you"
+print(s[-1::-1])
+```
+
+### Len Function
+``` python
+fruit = 'banana'
+x = len(fruit)
+print x
+```
+
+``` python
+ss = "bananananana"
+index=0
+while index<len(ss):
+    print(index,ss[index])
+    index=index+1
+
+for item in ss:print(item)
+
+count=0
+for char in ss:
+    if char == "a":
+        count = count + 1
+print count
+```
+
+```
+>>> ss
+'banananananana'
+>>> ss.upper()
+'BANANANANANANA'
+>>> ss.upper().lower()
+'banananananana'
+>>> ss.upper().lower().captalize()
+
+>>> ss.capitalize()
+'Banananananana'
+```
+
+```
+>>> ccc="  i love python    \n"
+>>> ccc
+'  i love python    \n'
+>>> print(ccc)
+  i love python    
+
+>>> ccc.strip()
+'i love python'
+>>> ccc.lstrip()
+'i love python    \n'
+>>> ccc.rstrip()
+'  i love python'
+```
+
+```
+aaa="1234567890"
+aaa.find("1")
+```
+
+```
+>>> ss
+'banananananana'
+>>> ss.find("a")
+1
+>>> ss.rfind("a")
+13
+>>> ss.index("a")
+1
+>>> ss.index("cc")
+Traceback (most recent call last):
+  File "<interactive input>", line 1, in <module>
+ValueError: substring not found
+>>> ss.find("cc")
+-1
+```
+
+``` python
+for index in range(len(ss)):
+    if "a" == ss[index]:
+        print("a is located at:", ss[index:].find("a") + index)
+```
