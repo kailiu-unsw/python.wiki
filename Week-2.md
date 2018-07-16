@@ -1,4 +1,5 @@
-# Lecture 5 Loops & Iterations
+# Week2 Lecture 1
+## Lecture 5 - Loops & Iterations
 
 ### For Iteration
 ``` python
@@ -112,7 +113,7 @@ for name in contacts:
     """%(name,name)
     print emailContent
 ```
-# Lecture 6 String
+## Lecture 6 - String
 ```  python
 str1 = "Hello"
 str2 = 'Python' * 3
@@ -257,3 +258,53 @@ print(email[email[:email.find("@")].rfind(" ")+1:email[email.find("@"):].find(" 
 str = 'fhgfh gfghfghgf luozhekai@pku.edu.cn kjhkj hejibo@pku.edu.cn hjgj'
 print [i for i in str.split() if '@' in i]
 ```
+
+## Lecture 7 - List
+```
+alist = ["a", "b", "c"]
+atuple = ("a", "b", "c")
+astring="abc"
+alist[1] = "python"
+print(alist)
+
+# atuple[1] = "python"
+# astring[1] = "python"
+```
+### List & string slicing
+Find "python" in list "alist"
+```
+alist = ["a", ' i really love python', 'c']
+alist[1].split()[-1]
+```
+### List concatenation
+``` python
+a=[1,2,3]
+b=[4,5,6]
+c=a+b
+print(c)
+a.extend(b)
+print(a)
+a.append([4,5,6])
+print(a)
+```
+
+``` python
+a = [1,2,3]
+b = [1,2,3]
+c = [4,5,6]
+
+print(a)
+a.extend(b)
+print(a)
+d.append(b)
+print(d)
+
+alist = [1,2,3,4,5,6,7,8,9,0]
+# Odd Number
+alist[::2]
+# Even Number
+alist[1::2]
+# Reverse
+alist[-1::-1]
+```
+
