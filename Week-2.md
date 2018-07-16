@@ -1,4 +1,4 @@
-# Week2 Lecture 1
+# Week2 - Lecture(1)
 ## Lecture 5 - Loops & Iterations
 
 ### For Iteration
@@ -306,5 +306,16 @@ alist[::2]
 alist[1::2]
 # Reverse
 alist[-1::-1]
+
+alist.pop(0)
+alist.insert(0,1)
+alist.reverse()
 ```
 
+```
+print(u"""同学，你真聪明，请教我一下Python，如何把下面得
+字符串逆序输出""")
+s=['u','o','y',' ','e','v','o','l',' ','I']
+s.reverse()
+print("".join(s))
+```
