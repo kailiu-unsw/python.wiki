@@ -93,3 +93,22 @@ average=float(sum)/n
 print('''the count is %s, the sum is %d,
 the average is %1.10f'''%(n,sum,average))
 ```
+
+``` python
+### practice, customized email
+contacts=["Jibo He",u"何吉波",u"波吉和",u"吉波何"]
+title=u"请假"
+for name in contacts:
+    emailContent=u"""尊敬的老师，
+
+    我是%s同学，非常抱歉，小明病了，我得照顾他。
+    请允许我请一年的假期。我依然想得A.
+
+    此致，
+         敬礼
+
+    %s
+    2018年7月16日
+    """%(name,name)
+    print emailContent
+```
