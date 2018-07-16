@@ -249,7 +249,7 @@ ss="my email address is liyibo@pku.edu.cn 123";
 print (ss[ss.rfind(" ",0,ss.find('@'))+1:ss.find(" ",ss.find('@')):1])
 ```
 
-```
+``` python
 email="from hahaah@hahaah  emmm"
 print(email[email[:email.find("@")].rfind(" ")+1:email[email.find("@"):].find(" ")+email.find("@")])
 
