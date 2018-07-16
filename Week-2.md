@@ -235,7 +235,7 @@ for index in range(len(ss)):
         print("a is located at:", ss[index:].find("a") + index)
 ```
 
-```
+``` python
 ilovepython = "i really love python"
 for word in ilovepython.split(" "):
     print(word)
