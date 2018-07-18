@@ -322,12 +322,20 @@ print("".join(s))
 
 ### Using in as an Operator (Page 22 Lecture 7)
 ``` python
-fhand = open('mbox-short.txt')
+fhand = open(r'C:\Users\lenovo\Desktop\jibo lecture  script\mbox-short.txt')
 for line in fhand:
-    line = line.rstrip()
-    if not line.startswith('From'):continue
-    words = line.split()
-    print words[2]
+    if not line.startswith('From'):
+        continue
+    email=line.rstrip().split()[1]
+    print(email)
+```
+
+```
+From hejibo@ueseo.org Sat Jan 5 09:14:16 2018
+From hejibo@ueseo.org Sat Jan 5 09:14:16 2018
+1
+23
+From hejibo@pku.edu.cn Sat Jan 5 09:14:16 2018
 ```
 
 ## Lecture 8
