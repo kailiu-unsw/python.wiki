@@ -362,3 +362,17 @@ print jjj
 >>> cdict.items()
 [(1, 7), ('Xiaoming', 59), ('Jibo', 1)]
 ```
+namecount.txt
+```
+zhen
+marquard
+cwen
+csev
+zhen
+zhen
+csev
+marquard
+csev
+zhen
+cwen
+```
