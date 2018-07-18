@@ -377,7 +377,7 @@ zhen
 cwen
 ```
 
-```
+``` python
 fhand=open('namecount.txt','r')
 allStrings=fhand.readlines()
 print(allStrings)
