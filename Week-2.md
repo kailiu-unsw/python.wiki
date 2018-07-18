@@ -343,3 +343,22 @@ From hejibo@pku.edu.cn Sat Jan 5 09:14:16 2018
 jjj = {'chuck':1, 'fred':42, 'jan':100}
 print jjj
 ```
+
+``` python
+>>> len(cdict)
+3
+>>> cdict.keys()
+[1, 'Xiaoming', 'Jibo']
+>>> cdict.values()
+[7, 59, 1]
+>>> cdict.items()
+[(1, 7), ('Xiaoming', 59), ('Jibo', 1)]
+>>> len(cdict)
+3
+>>> cdict.keys()
+[1, 'Xiaoming', 'Jibo']
+>>> cdict.values()
+[7, 59, 1]
+>>> cdict.items()
+[(1, 7), ('Xiaoming', 59), ('Jibo', 1)]
+```
