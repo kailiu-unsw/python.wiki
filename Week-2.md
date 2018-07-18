@@ -329,3 +329,9 @@ for line in fhand:
     words = line.split()
     print words[2]
 ```
+
+## Lecture 8
+``` python
+jjj = {'chuck':1, 'fred':42, 'jan':100}
+print jjj
+```
