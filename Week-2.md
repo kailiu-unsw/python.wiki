@@ -390,11 +390,21 @@ for item in allStrings:
         namecountDict[item]=namecountDict[item]+1
 print namecountDict
 
-# iterate dictionary by key
-for key in namecountDict.keys():
-    print("name %s appers %s times"% (key,namecountDict[key]))
+# sort by key
+keys=namecountDict.keys()
+print(keys)
+keys.sort()
+print(keys)
+for key in keys:
+    print("name %s appears %s times"%(key,namecountDict[key]))
 
-for (name,times) in namecountDict.items():
-    print("name %s appears %s times"% (name,times))
+# sort by value
+reversedDict={str(value)+"-"+key:key for (key,value) in namecountDict.items()}
+reversedList=reversedDict.keys()
+print(reversedList)
+reversedList.sort()
+print(reversedList)
+for key in reversedList:
+    print("The one who appeared %sth times is named as  %s" % (key.split("-")[0], reversedDict[key]))
 
 ```
