@@ -319,3 +319,13 @@ s=['u','o','y',' ','e','v','o','l',' ','I']
 s.reverse()
 print("".join(s))
 ```
+
+### Using in as an Operator (Page 22 Lecture 7)
+``` python
+fhand = open('mbox-short.txt')
+for line in fhand:
+    line = line.rstrip()
+    if not line.startswith('From'):continue
+    words = line.split()
+    print words[2]
+```
