@@ -338,7 +338,7 @@ From hejibo@ueseo.org Sat Jan 5 09:14:16 2018
 From hejibo@pku.edu.cn Sat Jan 5 09:14:16 2018
 ```
 
-## Lecture 8
+## Lecture 8 Dictionary
 ``` python
 jjj = {'chuck':1, 'fred':42, 'jan':100}
 print jjj
@@ -579,4 +579,9 @@ bdict = {(value,key):key for (key,value) in adict.items()}
 t=list(bdict.items())
 t.sort()
 print(t)
+```
+
+``` python
+adict = {"Zhangshangfeng":100,"Xiaoming":69,"Jibo":99,"Han meimei":99}
+print(sorted([(grade,name) for [name,grade] in adict.items()]))
 ```
