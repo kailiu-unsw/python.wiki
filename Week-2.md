@@ -376,3 +376,17 @@ csev
 zhen
 cwen
 ```
+
+```
+fhand=open('namecount.txt','r')
+allStrings=fhand.readlines()
+print(allStrings)
+namecountDict={}
+for item in allStrings:
+    item=item.strip()
+    if item not in namecountDict.keys():
+        namecountDict[item]=1
+    else:
+        namecountDict[item]=namecountDict[item]+1
+print namecountDict
+```
