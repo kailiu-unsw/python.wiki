@@ -504,3 +504,55 @@ TypeError: 'tuple' object does not support item assignment
 6
 >>>
 ```
+
+```
+atuple=()
+btuple=(1,2,"4")
+print(btuple)
+print(atuple)
+
+print(btuple[0])
+#print(btuple[6])
+
+len(btuple)
+
+
+for item in btuple:
+    print(item)
+# demo unmutable property of a tuple
+#btuple[1]=3
+
+x=4
+y="fred"
+#(x,y,z,m)=(4,'fred')
+
+
+fhand=open('namecount.txt','r')
+allStrings=fhand.readlines()
+##alllines=""
+##for line in allStrings:
+##    alllines = alllines+line.strip()+" "
+##print("^-^!")
+##print(alllines)
+
+fhand.close()
+print(allStrings)
+
+namecountDict={}
+for item in allStrings:
+    item=item.strip()
+    if item not in namecountDict.keys():
+        namecountDict[item]=1
+    else:
+        namecountDict[item]=namecountDict[item]+1
+#print(namecountDict)
+
+
+reversedDict={(value,key):key for (key,value) in namecountDict.items()}
+reversedList=list(reversedDict.keys())
+print(reversedList)
+reversedList.sort()
+print(reversedList)
+for (value,key) in reversedList:
+    print("The one who appeared %sth times is named as  %s"%(value,key))
+```
