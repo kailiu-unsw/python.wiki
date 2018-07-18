@@ -581,6 +581,7 @@ t.sort()
 print(t)
 ```
 
+### Super one-liner solution
 ``` python
 adict = {"Zhangshangfeng":100,"Xiaoming":69,"Jibo":99,"Han meimei":99}
 print(sorted([(grade,name) for [name,grade] in adict.items()]))
