@@ -433,3 +433,74 @@ print(reversedList)
 for key in reversedList:
     print("The one who appeared %sth times is named as  %s"%(key.split("-")[0],reversedDict[key]))
 ```
+
+## Lecture 9 Tuple
+```
+>>> dir(btuple)
+['__add__',
+ '__class__',
+ '__contains__',
+ '__delattr__',
+ '__doc__',
+ '__eq__',
+ '__format__',
+ '__ge__',
+ '__getattribute__',
+ '__getitem__',
+ '__getnewargs__',
+ '__getslice__',
+ '__gt__',
+ '__hash__',
+ '__init__',
+ '__iter__',
+ '__le__',
+ '__len__',
+ '__lt__',
+ '__mul__',
+ '__ne__',
+ '__new__',
+ '__reduce__',
+ '__reduce_ex__',
+ '__repr__',
+ '__rmul__',
+ '__setattr__',
+ '__sizeof__',
+ '__str__',
+ '__subclasshook__',
+ 'count',
+ 'index']
+>>> dir(btuple)
+*** Remote Interpreter Reinitialized  ***
+>>> 
+(1, 2, '4')
+()
+1
+1
+2
+4
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\jibo lecture  script\tupleDemo.py", line 15, in <module>
+    btule[1]=3
+NameError: name 'btule' is not defined
+>>> 
+*** Remote Interpreter Reinitialized  ***
+>>> 
+(1, 2, '4')
+()
+1
+1
+2
+4
+Traceback (most recent call last):
+  File "C:\Users\lenovo\Desktop\jibo lecture  script\tupleDemo.py", line 15, in <module>
+    btuple[1]=3
+TypeError: 'tuple' object does not support item assignment
+>>> btuple.count(1)
+1
+>>> btuple=(1,1,1,1,1,2,3,2,2,2)
+>>> btuple.count(1)
+5
+>>> btuple.index(3)
+6
+>>>
+```
