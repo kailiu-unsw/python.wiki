@@ -380,7 +380,15 @@ cwen
 ``` python
 fhand=open('namecount.txt','r')
 allStrings=fhand.readlines()
+##alllines=""
+##for line in allStrings:
+##    alllines = alllines+line.strip()+" "
+##print("^-^!")
+##print(alllines)
+
+fhand.close()
 print(allStrings)
+
 namecountDict={}
 for item in allStrings:
     item=item.strip()
@@ -389,6 +397,15 @@ for item in allStrings:
     else:
         namecountDict[item]=namecountDict[item]+1
 print namecountDict
+
+# iterate dictionary by key
+for key in namecountDict.keys():
+    print("name %s appears %s times"%(key,namecountDict[key]))
+print("---------------------------------")
+for (name,times) in namecountDict.items():
+    print("name %s appears %s times"%(name,times))
+print("---------------------------------")
+
 
 # sort by key
 keys=namecountDict.keys()
@@ -407,4 +424,12 @@ print(reversedList)
 for key in reversedList:
     print("The one who appeared %sth times is named as  %s" % (key.split("-")[0], reversedDict[key]))
 
+# sort by value only for values under 10
+reversedDict={str(value)+"-"+key:key for (key,value) in namecountDict.items()}
+reversedList=reversedDict.keys()
+print(reversedList)
+reversedList.sort()
+print(reversedList)
+for key in reversedList:
+    print("The one who appeared %sth times is named as  %s"%(key.split("-")[0],reversedDict[key]))
 ```
