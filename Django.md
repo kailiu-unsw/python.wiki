@@ -24,3 +24,18 @@ manage.py
 * `shelter/wsgi.py`: Provides a hook for web servers
 * `shelter/settings.py`:Configures Django
 * `shelter/urls.py`: Routes requests based on URL
+
+### Django Apps
+* An app is a folder with Python files.
+* With Django, an app is a component.
+* Each app fits a specific purpose.
+### Examples of Possible Apps
+* Blog
+* Forum
+* Wiki
+### Create a Django app
+```
+cd /Users/kailiu/Desktop
+cd wisdompets/
+ls
+```
