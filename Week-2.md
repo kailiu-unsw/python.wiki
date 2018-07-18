@@ -556,3 +556,27 @@ print(reversedList)
 for (value,key) in reversedList:
     print("The one who appeared %sth times is named as  %s"%(value,key))
 ```
+
+```
+# sort by key
+adict = {"Zhangshangfeng":100,"Xiaoming":69,"Jibo":99}
+t=list(adict.items())
+t.sort()
+print(t)
+# sort by value
+bdict = {value:key for (key,value) in adict.items()}
+t=list(bdict.items())
+t.sort()
+print(t)
+
+# sort by key
+adict = {"Zhangshangfeng":100,"Xiaoming":69,"Jibo":99,"Han meimei":99}
+t=list(adict.items())
+t.sort()
+print(t)
+# sort by value
+bdict = {(value,key):key for (key,value) in adict.items()}
+t=list(bdict.items())
+t.sort()
+print(t)
+```
