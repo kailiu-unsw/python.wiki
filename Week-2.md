@@ -586,3 +586,16 @@ print(t)
 adict = {"Zhangshangfeng":100,"Xiaoming":69,"Jibo":99,"Han meimei":99}
 print(sorted([(grade,name) for [name,grade] in adict.items()]))
 ```
+
+## Lecture 10
+`fhand = open('touch-event-log-file.txt', 'r')`
+* mode is optional and should be 'r' if we are planning reading the file and 'w' if we are going to write the file.
+
+``` python
+fhand = open("C:\Users\lenovo\Desktop\jibo lecture  script\mbox-short.txt")
+count = 0
+for line in fhand:
+    count = count+1
+print("this file has %s lines"%count)
+fhand.close()
+```
