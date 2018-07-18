@@ -1,4 +1,4 @@
-# Week2-1 Lecture Code
+# Week2 Lecture Code
 ## Lecture 5 - Loops & Iterations
 
 ### For Iteration
