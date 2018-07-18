@@ -389,4 +389,12 @@ for item in allStrings:
     else:
         namecountDict[item]=namecountDict[item]+1
 print namecountDict
+
+# iterate dictionary by key
+for key in namecountDict.keys():
+    print("name %s appers %s times"% (key,namecountDict[key]))
+
+for (name,times) in namecountDict.items():
+    print("name %s appears %s times"% (name,times))
+
 ```
