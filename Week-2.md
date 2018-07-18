@@ -587,7 +587,7 @@ adict = {"Zhangshangfeng":100,"Xiaoming":69,"Jibo":99,"Han meimei":99}
 print(sorted([(grade,name) for [name,grade] in adict.items()]))
 ```
 
-## Lecture 10
+## Lecture 10 Text File Processing
 `fhand = open('touch-event-log-file.txt', 'r')`
 * mode is optional and should be 'r' if we are planning reading the file and 'w' if we are going to write the file.
 
@@ -597,5 +597,13 @@ count = 0
 for line in fhand:
     count = count+1
 print("this file has %s lines"%count)
+fhand.close()
+```
+
+``` python
+fhand =open('HelloWorld.txt','a')
+#print >>fhand,"I love python"*10000
+for i in range(10):
+    fhand.write("%s\t"%i)
 fhand.close()
 ```
