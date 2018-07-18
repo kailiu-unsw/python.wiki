@@ -435,7 +435,7 @@ for key in reversedList:
 ```
 
 ## Lecture 9 Tuple
-```
+``` python
 >>> dir(btuple)
 ['__add__',
  '__class__',
