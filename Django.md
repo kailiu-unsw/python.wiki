@@ -39,3 +39,12 @@ cd /Users/kailiu/Desktop
 cd wisdompets/
 ls
 ```
+
+Regular | String That Matches
+---|---
+ducky | rubber ducky
+\d | 1
+\d+ | 12 ounces
+^admin/ | admin/inventory/item
+suffix$ | anything-suffix
+^$ | 
