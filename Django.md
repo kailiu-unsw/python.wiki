@@ -67,3 +67,4 @@ url patterns = [
 Are used for for loops, ifs, structural elements as well as some control logic
 
 * {{ variable | filter }}
+
