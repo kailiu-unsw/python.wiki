@@ -127,3 +127,36 @@ def current_datetime(request):
     html = "<html><body>It is now %s.</body></html>" % now
     return HttpResponse(html)
 ```
+
+view.py
+```
+from django.template import Template, Context
+
+def LovePython(request):
+
+    now = datetime.datetime.now()
+#fp = open('C:\Users\Dr.He\Desktop\Courses\Python\Lecture 17 - Django\mysite\mysite\static\ILovePythonTemplate.html')
+    fp = open('/home/ilovepython666/mysite/mysite/static/ILovePythonTemplate.html')
+
+    t = Template(fp.read())
+    fp.close()
+
+    html = t.render(Context({'current_date': now}))
+    return HttpResponse(html)
+```
+url.py
+```
+from django.conf.urls import url from django.contrib import admin
+from mysite.views import hello, current_datetime,LovePython
+urlpatterns = [
+url(r'^admin/', admin.site.urls), url(r'^hello/$', hello), url(r'^time/$', current_datetime),
+url(r'^love/$', LovePython), ]
+```
+在static/ILovePythonTemplate.html里面写入 
+```
+<html>
+<body>
+<h1>I love python</h1>
+<b>Jibo He</b><br> {{ current_date }} </body>
+</html>
+```
