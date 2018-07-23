@@ -87,5 +87,5 @@ django-admin startproject mysite
 ```
 
 ```
-python manage.py rumserver
+python manage.py runserver
 ```
