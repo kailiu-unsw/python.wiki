@@ -48,3 +48,22 @@ ducky | rubber ducky
 ^admin/ | admin/inventory/item
 suffix$ | anything-suffix
 ^$ | 
+* ducky anywhere found in the string
+* \d single digit character
+* \d+ one or more digit characters
+* python.org
+
+``` python
+url patterns = [
+   url(r'^$', views.home, name='index'),
+]
+*  r raw string
+```
+
+### Template Syntax
+* {{ variable }}
+* {% tag %}
+
+Are used for for loops, ifs, structural elements as well as some control logic
+
+* {{ variable | filter }}
