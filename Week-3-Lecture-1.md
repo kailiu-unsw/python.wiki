@@ -59,3 +59,24 @@ worksheet.insert_image('B2', 'jibo-robot.JPG')
 
 workbook.close()
 ```
+
+```
+sheet1 = book.add_sheet("ShowMeThePower")
+for col in xrange(1,10):
+    for row in xrange(col,10):
+        sheet1.write(row-1, col-1, row*col)
+book.save("WriteAlot.xls")
+print '-_-!'
+
+
+###write xlsx format example
+import xlsxwriter
+workbook = xlsxwriter.Workbook('99matrix.xlsx')
+worksheet = workbook.add_worksheet("99maxtrix")
+
+for col in xrange(1,10):
+    for row in xrange(col,10):
+        #sheet1.write(row-1, col-1, row*col)
+        worksheet.write(row-1, col-1, "%s*%s=%s"%(row,col, row*col))
+workbook.close()
+```
