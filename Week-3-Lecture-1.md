@@ -60,7 +60,7 @@ worksheet.insert_image('B2', 'jibo-robot.JPG')
 workbook.close()
 ```
 
-```
+``` python
 sheet1 = book.add_sheet("ShowMeThePower")
 for col in xrange(1,10):
     for row in xrange(col,10):
