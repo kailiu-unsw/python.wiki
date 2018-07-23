@@ -93,3 +93,11 @@ python manage.py migrate
 ```
 python manage.py runserver
 ```
+
+在mysite/mysite目录下新建view.py,输入下面的代码
+```
+from django.http import HttpResponse
+
+def hello(request):
+    return HttpResponse("I love Python! ^-^")
+```
