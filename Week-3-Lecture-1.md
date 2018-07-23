@@ -101,3 +101,29 @@ from django.http import HttpResponse
 def hello(request):
     return HttpResponse("I love Python! ^-^")
 ```
+### 第一个动态页面：获取时间
+url.py
+```
+from django.conf.urls import url
+from django.contrib import admin
+from mysite.views import hello,current_datetime
+urlpatterns = [
+    url(r'^admin/', admin.site.urls),
+    url(r'^hello/$', hello),
+    url(r'^time/$', current_datetime),
+]
+```
+view.py
+```
+from django.http import HttpResponse
+import datetime
+
+
+def hello(request):
+    return HttpResponse("I love Python! ^-^")
+
+def current_datetime(request):
+    now = datetime.datetime.now()
+    html = "<html><body>It is now %s.</body></html>" % now
+    return HttpResponse(html)
+```
