@@ -296,3 +296,72 @@ pylab.axis('off')
 pylab.savefig('heart.png') 
 fig =pylab.show()
 ```
+
+## Crawler
+python 2
+```
+# -*- coding: utf-8 -*-
+import urllib2
+response = urllib2.urlopen('http://python.org/')
+html = response.read()
+print response
+print html
+```
+python 3
+```
+from urllib import request
+response = request.urlopen(r'http://python.org/')
+html = response.read()
+print (response)
+print (html)
+```
+
+下载一个网页
+```
+# -*- coding: utf-8 -*-
+import urllib2
+request = urllib2.Request('http://ratemyprofessor.com/') #注意大小写
+request.add_header("User-Agent", "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; AcooBrowser; .NET CLR 1.1.4322; .NET CLR 2.0.50727)")
+opener = urllib2.build_opener()
+response = opener.open(request)     # 获取服务器返回信息
+html = response.read()
+print html
+
+f = open('myfile.html', 'w')
+f.write(html)
+f.close()
+```
+
+```
+# -*- coding: utf-8 -*-
+from bs4 import BeautifulSoup
+import cPickle as p1
+
+
+def getNum_students(soup):
+ soupParsed = BeautifulSoup(soup)
+ Num_students = soupParsed.find("div", {"class":"table-toggle rating-count active"})
+   if Num_students is None:
+      Num_students = []
+    else:
+      Num_students = Num_students .text[:-16]
+
+    return  Num_students
+
+def getSchoolNames(soup):
+    soupParsed = BeautifulSoup(soup)
+    Schoolname = soupParsed.find("h2",{"class":"schoolname"}).text
+    if Schoolname is None:
+    Schoolname = []
+    else:
+  Schoolname = soupParsed.find("h2",{"class":"schoolname"}).text
+    return Schoolname
+
+reviewfile = '/Users/hejibo/Desktop/Courses/Python/Final/Lecture 22. 爬虫/ratemyprofessor-product-review-1901092-page.data'
+f = file(reviewfile)
+soup = p1.load(f)
+#print soup
+f.close()
+print(getNum_students(soup))
+print(getSchoolNames(soup))
+```
