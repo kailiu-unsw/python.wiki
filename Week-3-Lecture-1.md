@@ -1,6 +1,6 @@
-# Week 3 Lecture Summary
+# Week 3 Lecture - Summary
 
-## Lecture 11 Excel File Processing
+## Lecture 11 - Excel File Processing
 
 ### Python Modules for Excel Processing
 * xlrd: reading data and formatting from .xls files
@@ -80,7 +80,7 @@ for col in xrange(1,10):
         worksheet.write(row-1, col-1, "%s*%s=%s"%(row,col, row*col))
 workbook.close()
 ```
-## Lecture 17 Dynamic website using Django 
+## Lecture 17 - Dynamic website using Django 
 ### Code
 ```
 django-admin startproject mysite
@@ -95,7 +95,7 @@ python manage.py runserver
 ```
 ### Set-up a project
 Terminal.app
-``` python
+```
 Last login: Mon Jul 23 16:07:08 on ttys000
 server:~ username$ cd /Users/username/Desktop
 server:Desktop username$ django-admin startproject mysite
@@ -138,7 +138,7 @@ Quit the server with CONTROL-C.
 
 在mysite/mysite目录下新建views.py,输入下面的代码
 
-```
+``` python
 from django.http import HttpResponse
 
 def hello(request):
@@ -156,7 +156,7 @@ url(r'^hello/$', hello),
 ### 第一个动态页面：获取时间
 
 url.py
-```
+``` python
 from django.conf.urls import url
 from django.contrib import admin
 from mysite.views import hello,current_datetime
@@ -169,8 +169,8 @@ urlpatterns = [
 ```
 
 views.py
-```
-from django.http import HttpResponse
+``` python
+from Djangogo.http import HttpResponse
 import datetime
 
 def hello(request):
@@ -200,7 +200,7 @@ def current_datetime(request):
 
 ### Template
 views.py
-```
+``` python
 from django.template import Template, Context
 
 def LovePython(request):
@@ -218,7 +218,7 @@ def LovePython(request):
 
 
 在static/ILovePythonTemplate.html里面写入 
-```
+``` html
 <html>
 <body>
 <h1>I love python</h1>
