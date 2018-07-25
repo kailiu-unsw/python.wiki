@@ -81,7 +81,7 @@ for col in xrange(1,10):
 workbook.close()
 ```
 ## Lecture 17 Dynamic website using Django 
-
+### Code
 ```
 django-admin startproject mysite
 ```
@@ -93,13 +93,14 @@ python manage.py migrate
 ```
 python manage.py runserver
 ```
-
+### Set-up a project
+Terminal.app
 ``` python
 Last login: Mon Jul 23 16:07:08 on ttys000
-server:~ kailiu$ cd /Users/kailiu/Desktop
-server:Desktop kailiu$ django-admin startproject mysite
-server:Desktop kailiu$ cd mysite
-server:mysite kailiu$ python3 manage.py migrate
+server:~ username$ cd /Users/username/Desktop
+server:Desktop username$ django-admin startproject mysite
+server:Desktop username$ cd mysite
+server:mysite username$ python3 manage.py migrate
 Operations to perform:
   Apply all migrations: admin, auth, contenttypes, sessions
 Running migrations:
@@ -117,7 +118,7 @@ Running migrations:
   Applying auth.0008_alter_user_username_max_length... OK
   Applying auth.0009_alter_user_last_name_max_length... OK
   Applying sessions.0001_initial... OK
-server:mysite kailiu$ python3 manage.py runserver
+server:mysite username$ python3 manage.py runserver
 Performing system checks...
 
 System check identified no issues (0 silenced).
@@ -131,16 +132,29 @@ Quit the server with CONTROL-C.
 [25/Jul/2018 03:02:39] "GET /static/admin/fonts/Roboto-Light-webfont.woff HTTP/1.1" 200 81348
 [25/Jul/2018 03:02:39] "GET /static/admin/fonts/Roboto-Regular-webfont.woff HTTP/1.1" 200 80304
 ```
+浏览器里面打开 http://localhost:8000 就可以看见It works!说明配置好了
 
+### 第一个动态页面：获取时间
 
-在mysite/mysite目录下新建view.py,输入下面的代码
+在mysite/mysite目录下新建views.py,输入下面的代码
+
 ```
 from django.http import HttpResponse
 
 def hello(request):
     return HttpResponse("I love Python! ^-^")
 ```
+
+修改mysite/mysite目录下urls.py为
+
+``` python
+from django.conf.urls import url from django.contrib import admin from mysite.views import hello urlpatterns = [
+url(r'^admin/', admin.site.urls),
+url(r'^hello/$', hello),
+]
+```
 ### 第一个动态页面：获取时间
+
 url.py
 ```
 from django.conf.urls import url
@@ -151,12 +165,13 @@ urlpatterns = [
     url(r'^hello/$', hello),
     url(r'^time/$', current_datetime),
 ]
+
 ```
-view.py
+
+views.py
 ```
 from django.http import HttpResponse
 import datetime
-
 
 def hello(request):
     return HttpResponse("I love Python! ^-^")
@@ -167,7 +182,24 @@ def current_datetime(request):
     return HttpResponse(html)
 ```
 
-view.py
+浏览器里面输入：http://localhost:8000/hello/
+浏览器里面输入：http://localhost:8000/time/
+分别可以看见 “I love Python! ^-^” 和 “时间”
+
+### Upload the website to pythonanywhere.com
+1. Create an account.
+2. `[Web-Apps]`-`[Open-Web-tab]`-`[Add a new web app]`
+3. Select a Python Web framework - `"Django"`
+4. Select a Python version `"Python 3.6"` Please select your Python version according to your computer set-up. Some of the students use python 3.7, it's okay if you choose Python3.6.
+5. Quickstart new Django project - Please name your website "mysite" in default to avoid problems. If you removed mysite before, the files of removed website is still remaining. Please delete the file folder "mysite" and set up a website again. 
+6. The website is set up, and you could see "it works" if you go to the website.
+7. `[Code]`-`[Source code]`-`[Go to directory]`
+8. `[Directories]`-`[mysite]` The directory is `/home/username/mysite/mysite`.
+9. You could delete `urls.py` and upload your `urls.py` and `views.py`.
+10. Reload your web app, and goto `http://username.pythonanywhere.com/hello/` and `http://username.pythonanywhere.com/time/`
+
+### Template
+views.py
 ```
 from django.template import Template, Context
 
@@ -183,14 +215,8 @@ def LovePython(request):
     html = t.render(Context({'current_date': now}))
     return HttpResponse(html)
 ```
-url.py
-```
-from django.conf.urls import url from django.contrib import admin
-from mysite.views import hello, current_datetime,LovePython
-urlpatterns = [
-url(r'^admin/', admin.site.urls), url(r'^hello/$', hello), url(r'^time/$', current_datetime),
-url(r'^love/$', LovePython), ]
-```
+
+
 在static/ILovePythonTemplate.html里面写入 
 ```
 <html>
