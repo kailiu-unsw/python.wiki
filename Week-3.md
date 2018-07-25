@@ -225,3 +225,74 @@ def LovePython(request):
 <b>Jibo He</b><br> {{ current_date }} </body>
 </html>
 ```
+
+## Lecture 21 Graph with Matplotlib
+
+`pip install numpy`
+
+
+`pip install matplotlib`
+
+``` 
+import numpy as np 	# import numpy
+import pylab as pl		# import pylab interface
+
+
+times = np.arange ( 0, 5, 0.01 ) 	# define x-vector
+fun  = lambda x : np.cos (20 *x) * np.exp (- pl.absolute(x) )
+		# define some function fun (x)
+
+pl.plot ( times, fun(times) ) 	# plot fun (t) vs. t
+pl.xlabel ('time' ) 		# creating x-label
+pl.ylabel ('position')		# creating y-label
+
+pl.title ( 'damped oscillation') 	 	# setting the title
+pl.show()				 # show the plot
+```
+
+```
+# -*- coding: utf-8 -*- import pylab
+import pylab
+import scipy
+from pylab import mpl
+mpl.rcParams['font.sans-serif'] = ['SimHei']
+mpl.rcParams['axes.unicode_minus'] = False #解决保存图像是负号'-'显示为方块的问题 
+x = scipy.linspace(-2,2,1000)
+y1 = scipy.sqrt(1-(abs(x)-1)**2)
+y2 = -3*scipy.sqrt(1-(abs(x)/2)**0.5)
+pylab.fill_between(x, y1, color='red')
+pylab.fill_between(x, y2, color='red')
+pylab.xlim([-2.5, 2.5])
+
+pylab.text(0, -0.4, u'我爱北大', fontsize=24, fontweight='bold', color='white', horizontalalignment='center') 
+pylab.axis('off')
+pylab.savefig('heart.png') 
+fig =pylab.show()
+```
+
+```
+# -*- coding: utf-8 -*- import pylab
+import pylab
+import scipy
+from pylab import mpl
+#mpl.rcParams['font.sans-serif'] = ['SimHei']
+#mpl.rcParams['axes.unicode_minus'] = False #解决保存图像是负号'-'显示为方块的问题
+
+
+from matplotlib.font_manager import FontProperties
+font=FontProperties(fname='/Users/hejibo/Desktop/Courses/Python/Final/Lecture 21 - Matolotlib/SimHei.ttf',size=10)
+#ax1.set_xticklabels(ability_labels,fontproperties=font)
+
+
+x = scipy.linspace(-2,2,1000)
+y1 = scipy.sqrt(1-(abs(x)-1)**2)
+y2 = -3*scipy.sqrt(1-(abs(x)/2)**0.5)
+pylab.fill_between(x, y1, color='red')
+pylab.fill_between(x, y2, color='red')
+pylab.xlim([-2.5, 2.5])
+
+pylab.text(0, -0.4, u'我爱❤️北大', fontsize=24,fontproperties=font, fontweight='bold', color='white', horizontalalignment='center') 
+pylab.axis('off')
+pylab.savefig('heart.png') 
+fig =pylab.show()
+```
